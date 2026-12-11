@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>PASTYTV_ — Pausa</title>
+<style>
+  @font-face { font-family: "Orbitron"; src: url(fonts/Orbitron.ttf) format("truetype"); font-weight: 400 900; }
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas { display: block; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script>
+// ===================== MODIFICA QUI =====================
+window.SCENE = {
+  type: 'pausa',
+  hud: 'IN PAUSA',
+  title: 'TORNO SUBITO',
+  sub: 'Non andate da nessuna parte',
+  showElapsed: true,   // mostra da quanto dura la pausa
+};
+// =========================================================
+</script>
+<script src="scene.js"></script>
+</body>
+</html>

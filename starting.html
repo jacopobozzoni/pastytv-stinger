@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<title>PASTYTV_ — Starting</title>
+<style>
+  @font-face { font-family: "Orbitron"; src: url(fonts/Orbitron.ttf) format("truetype"); font-weight: 400 900; }
+  html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+  body { display: flex; align-items: center; justify-content: center; }
+  canvas { display: block; }
+</style>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script>
+// ===================== MODIFICA QUI =====================
+window.SCENE = {
+  type: 'start',
+  hud: 'IN ARRIVO',
+  title: 'STIAMO PER INIZIARE',
+  minutes: 5,          // durata del conto alla rovescia (minuti)
+  at: '',              // oppure un orario fisso, es. '21:00' (ha la precedenza su minutes)
+  zeroText: 'SI PARTE!',
+  messages: [
+    'Prendi da bere e mettiti comodo',
+    'Scrivi in chat da dove ci guardi',
+    'Segui il canale per non perderti le prossime live',
+  ],
+};
+// =========================================================
+</script>
+<script src="scene.js"></script>
+</body>
+</html>
